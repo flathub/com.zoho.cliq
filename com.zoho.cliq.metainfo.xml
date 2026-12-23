@@ -65,7 +65,7 @@
   <requires>
     <control>keyboard</control>
     <control>pointing</control>
-    <display_length compare="ge">1024</display_length>
+    <display_length compare="ge">768</display_length>
   </requires>
   <screenshots>
     <screenshot type="default">
@@ -74,7 +74,7 @@
     </screenshot>
   </screenshots>
   <releases>
-    <release version="1.8.8" date="2026-12-10">
+    <release version="1.8.8" date="2026-12-23">
       <description>
         <ul>
           <li>Electron Framework version updated.</li>
