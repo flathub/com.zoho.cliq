@@ -58,6 +58,15 @@
   <project_license>LicenseRef-proprietary=https://www.zoho.com/cliq/terms.html</project_license>
   <url type="homepage">https://www.zoho.com/cliq/</url>
   <url type="help">https://www.zoho.com/cliq/resources/</url>
+  <branding>
+    <color type="primary" scheme_preference="light">#8899a6</color>
+    <color type="primary" scheme_preference="dark">#15202B</color>
+  </branding>
+  <requires>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <display_length compare="ge">768</display_length>
+  </requires>
   <screenshots>
     <screenshot type="default">
       <image>https://www.zohowebstatic.com/sites/zweb/images/cliq/cliq-desktopapp.png</image>
@@ -65,15 +74,17 @@
     </screenshot>
   </screenshots>
   <releases>
-    <release version="1.8.8" date="2026-12-10">
+    <release version="1.8.8" date="2026-12-23">
       <description>
         <ul>
-          <li>Strengthened security for a safer and more reliable experience.</li>
-          <li>Expanded language support for a more localized experience.</li>
-          <li>Fixed an issue that could cause a blank screen after an app update, making updates more dependable.</li>
+          <li>Electron Framework version updated.</li>
+          <li>Fixed the issue where blank screen appears on request/loading failure.</li>
         </ul>
       </description>
     </release>
   </releases>
-  <content_rating type="oars-1.1" />
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-chat">intense</content_attribute>
+    <content_attribute id="social-audio">intense</content_attribute>
+  </content_rating>
 </component>
